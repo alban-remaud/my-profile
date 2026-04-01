@@ -1,0 +1,143 @@
+body {
+  background-color: #f4f1ea;
+  font-family: Arial, sans-serif;
+  color: #2e2e2e;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Center the whole page */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* effet hover */
+.card:hover {
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Titles */
+h1 {
+  color: #1d3557;
+}
+
+h2 {
+  color: #e76f51;
+}
+
+/* Links */
+a {
+  color: #f77f00;
+  text-decoration: none;
+}
+
+/* 🔥 AJOUT : transition smooth */
+a {
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #d62828;
+}
+
+/* 🔥 AJOUT : bouton */
+.btn {
+  background-color: #f77f00;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.btn:hover {
+  background-color: #d62828;
+  color: white;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+}
+
+/* 🔥 AJOUT : liste horizontale */
+.list-inline li {
+  display: inline;
+  margin: 0 10px;
+}
+
+/* Image */
+img {
+  border-radius: 50%;
+  margin: 20px 0;
+}
+
+/* Responsive design */
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+
+/* Image ronde  */
+.img-circle {
+  border-radius: 50%;
+}
+
+/* 🔥 Centrer facilement */
+.text-center {
+  text-align: center;
+}
+
+/* Bouton */
+.btn {
+  background-color: #f77f00;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+/* Espace entre texte et bouton */
+p + .btn {
+  margin-top: 15px;
+}
+
+/* Liste inline */
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0px 20px;
+}
